@@ -3,6 +3,7 @@
 CRDO is a beautifully designed landing page for a gamified running app that transforms fitness into achievement, accountability, and connection. This page showcases CRDO's features, offers discounted pre-orders via Stripe, and informs users about the product launch.
 
 Here is a link to the website: https://crdo-fitness.vercel.app/
+www.crdo.fitness
 
 ---
 
